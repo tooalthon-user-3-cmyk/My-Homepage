@@ -9,5 +9,5 @@ venue: 'Accepted at COMLW 2025 - Conference on Machine Learning Workshop on Larg
 slidesurl: 'http://yourwebsite.com/files/slides-ipsum-lorem-workshop.pdf'
 paperurl: 'https://openreview.net/forum?id=example123wpsk'
 bibtexurl: 'http://yourwebsite.com/files/bibtex-ipsum-lorem-workshop.bib'
-citation: 'John Smith, et al. (2025). \"Ipsum Lorem is all you need for a workshop.\" <i>Accepted at COMLW 2025 - Conference on Machine Learning Workshop on Large Language Models</i>.'
+citation: 'John Smith, et al. (2025). "Ipsum Lorem is all you need for a workshop." <i>Accepted at COMLW 2025 - Conference on Machine Learning Workshop on Large Language Models</i>.'
 ---
